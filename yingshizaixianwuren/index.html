@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影视在线无人区与二在线看_影视资源免费在线播放_高清影视在线观看</title>
+<meta name="description" content="影视在线无人区与二在线看提供高清影视免费在线播放，聚合无人区与二等热门影片资源，支持手机与电脑流畅观看。">
+<meta name="keywords" content="影视在线无人区与二在线看,影视资源,高清在线播放,免费影视观看">
+<meta name="author" content="影视在线无人区与二在线看">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "影视在线无人区与二在线看",
+  "url": "https://example.com/",
+  "description": "影视在线无人区与二在线看，聚合无人区与二等高清影视资源，提供流畅在线观看体验。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-dark:#3a2fd0;
+  --brand-soft:#eef0ff;
+  --accent:#ff6a3d;
+  --ink:#161829;
+  --ink-2:#3d4157;
+  --muted:#6b7089;
+  --line:#e2e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,24,41,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.eyebrow{
+  display:inline-block;
+  font-size:.78rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--brand);
+  background:var(--brand-soft);
+  padding:.3em 1em;
+  border-radius:999px;
+  margin-bottom:.8em;
+  font-weight:700;
+}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.4px;
+  max-width:60%;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);
+}
+.site-nav ul{display:flex;gap:1.4rem;align-items:center;}
+.site-nav a{
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  padding:.35rem 0;position:relative;transition:color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{color:var(--brand);outline:none;}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--brand);transition:width .25s;
+}
+.site-nav a:hover::after,.site-nav a:focus::after{width:100%;}
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(24,20,70,.94),rgba(91,75,255,.78) 55%,rgba(255,106,61,.72));
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3.5rem,9vw,6.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.18),transparent 45%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero p{color:rgba(255,255,255,.9);font-size:1.02rem;max-width:36em;}
+.hero h1 span{color:#ffd9c9;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(255,106,61,.38);}
+.btn-primary:hover{transform:translateY(-2px);background:#ff5722;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.25);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:22px;padding:1.2rem;backdrop-filter:blur(8px);
+  box-shadow:0 20px 50px rgba(10,8,40,.35);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card h3{color:#fff;margin:.9rem 0 .3rem;font-size:1.05rem;}
+.hero-card p{color:rgba(255,255,255,.85);font-size:.88rem;margin:0;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.8);}
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head p{margin-bottom:0;}
+/* Featured grid */
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(22,24,41,.14);border-color:#cdd1ff;}
+.card:focus-within{outline:2px solid var(--brand);outline-offset:2px;}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;}
+.card-body p{font-size:.9rem;margin:0;color:var(--muted);}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem;}
+.tag{
+  font-size:.75rem;padding:.18rem .65rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1.1rem;font-size:.88rem;color:var(--ink-2);font-weight:600;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;
+  background:#fff;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.9rem;width:10.5rem;
+  color:var(--ink);padding:.35rem 0;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.85rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-hint{font-size:.85rem;color:var(--muted);margin-bottom:1rem;display:none;}
+.search-hint.show{display:block;}
+/* Film list */
+.film-list{display:grid;gap:1.2rem;}
+.film-item{
+  display:grid;grid-template-columns:170px 1fr;gap:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);align-items:center;
+  transition:border-color .25s,transform .25s;
+}
+.film-item:hover{border-color:#cdd1ff;transform:translateX(4px);}
+.film-item img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;}
+.film-info h3{margin:0 0 .35rem;font-size:1.08rem;}
+.film-info p{font-size:.9rem;margin:0 0 .5rem;color:var(--muted);}
+.meta-line{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.82rem;color:var(--muted);}
+/* Likes / collect */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.9rem;color:var(--ink-2);font-weight:600;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.act.on.like{background:var(--accent);border-color:var(--accent);}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+/* Info band */
+.band{
+  background:linear-gradient(135deg,#1b1a3f,#3a2fd0 65%,#5b4bff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);
+  position:relative;overflow:hidden;
+}
+.band::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;
+  border-radius:50%;background:rgba(255,106,61,.35);filter:blur(10px);
+}
+.band h2{color:#fff;position:relative;}
+.band p{color:rgba(255,255,255,.86);position:relative;max-width:52em;}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem;margin-top:1.8rem;position:relative;}
+.band-item{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:1.1rem;
+}
+.band-item h3{font-size:1rem;color:#fff;margin-bottom:.4rem;}
+.band-item p{font-size:.88rem;margin:0;}
+/* Timeline */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;
+  background:#fff;border-radius:14px;border-left:4px solid var(--brand);
+  padding:1rem 1.2rem;box-shadow:var(--shadow);align-items:start;
+}
+.tl-date{font-weight:800;color:var(--brand);font-size:.92rem;}
+.tl-item h3{margin:0 0 .25rem;font-size:1.02rem;}
+.tl-item p{margin:0;font-size:.9rem;color:var(--muted);}
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:60em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q span{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q span{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.92rem;color:var(--muted);}
+/* Footer */
+.site-footer{
+  background:#14152c;color:#c9cde3;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+  padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{color:#a8adcb;font-size:.9rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{font-size:.9rem;color:#c9cde3;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  padding-top:1.2rem;font-size:.82rem;color:#8b90b0;
+}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14152c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* Back to top */
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(91,75,255,.45);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{transform:translateY(-3px);background:var(--brand-dark);}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-card{max-width:520px;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(22,24,41,.1);
+    display:none;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:0;padding:.6rem 6vw;}
+  .site-nav li{border-bottom:1px solid var(--line);}
+  .site-nav li:last-child{border-bottom:none;}
+  .site-nav a{display:block;padding:.8rem 0;}
+  .filter-bar{gap:.5rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .film-item{grid-template-columns:1fr;}
+  .film-item img{aspect-ratio:16/9;}
+  .tl-item{grid-template-columns:1fr;gap:.3rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-actions{flex-direction:column;}
+  .hero-actions .btn{justify-content:center;}
+  .hero-stats{gap:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">影</span>
+      <span>影视在线无人区与二在线看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门推荐</a></li>
+        <li><a href="#library">影视库</a></li>
+        <li><a href="#value">观看指南</a></li>
+        <li><a href="#news">片单资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清影视 · 免费在线播放</span>
+        <h1>影视在线无人区与二在线看：<span>把好片装进一次点击</span></h1>
+        <p>影视在线无人区与二在线看专注聚合高口碑影片与剧集资源。无论你搜索无人区故事片、现实主义剧情片，还是想看第二部续作与同类型精选，都能在这里找到清晰、稳定、顺手的播放体验。页面按题材、年份与热度整理，手机与电脑均可流畅浏览。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">立即挑选片源</a>
+          <a class="btn btn-ghost" href="#value">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,600+</strong><span>在库影视条目</span></div>
+          <div><strong>98.6%</strong><span>播放加载成功率</span></div>
+          <div><strong>7×24</strong><span>线路巡检与维护</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/wurenqu-film/760/480" alt="影视在线无人区与二在线看首页主推影片海报预览" loading="lazy" width="760" height="480">
+        <h3>本周聚焦片单：无人区影像单元</h3>
+        <p>公路、荒漠、边缘人物与现实抉择，一次看够同主题佳作。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hot -->
+  <section id="hot">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门推荐</span>
+        <h2>影迷回看率最高的四类片单</h2>
+        <p>影视在线无人区与二在线看的内容编辑团队每周更新一次推荐，依据真实播放完成度、收藏量与评论区讨论热度排序，帮助你决定今晚看什么。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/wurenqu-a/640/360" alt="无人区主题剧情片推荐海报，荒漠公路与孤身旅人" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>无人区影像单元</h3>
+            <p>以边远公路与荒原为背景的剧情作品，叙事节奏克制，人物关系张力十足，适合喜欢现实主义题材的观众。</p>
+            <div class="tag-row"><span class="tag">剧情</span><span class="tag">公路</span><span class="tag">现实题材</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/wurenqu-b/640/360" alt="系列续作精选海报，第二部作品人物群像" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>系列续作第二部</h3>
+            <p>续作不靠重复堆料，而是在人物弧光上继续推进。集中展示第二部的完整观看顺序与前情提要，方便回看衔接。</p>
+            <div class="tag-row"><span class="tag">续作</span><span class="tag">系列</span><span class="tag">剧情</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/wurenqu-c/640/360" alt="高分剧情片合集海报，城市夜色与人物侧影" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>高分剧情长片</h3>
+            <p>评分稳定的长片集合，情节完整、摄影讲究，适合周末一次性看完，也适合用来对比不同导演的镜头语言。</p>
+            <div class="tag-row"><span class="tag">高分</span><span class="tag">长片</span><span class="tag">精选</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/wurenqu-d/640/360" alt="悬疑推理剧集推荐海报，冷色调室内场景" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h3>悬疑推理剧集</h3>
+            <p>线索密度高、反转自然，适合边看边猜。每条剧集标注了可跳过的前情段落，追剧不必担心漏掉关键信息。</p>
+            <div class="tag-row"><span class="tag">悬疑</span><span class="tag">剧集</span><span class="tag">推理</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filter -->
+  <section id="library">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影视库</span>
+        <h2>按题材筛选，快速定位想看的影像</h2>
+        <p>下方为影视在线无人区与二在线看的部分在库条目，可按关键词实时筛选。想找无人区题材、第二部续作或本周新上线的内容，输入名称或题材即可看到即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="wuren">无人区</button>
+        <button class="filter-btn" data-filter="xu">第二部</button>
+        <button class="filter-btn" data-filter="ju">剧集</button>
+        <button class="filter-btn" data-filter="xin">新上线</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索片名或题材" aria-label="搜索片名或题材">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint"></p>
+
+      <div class="film-list" id="filmList">
+        <article class="film-item" data-cat="wuren" data-name="无人区之路 荒漠公路">
+          <img src="https://picsum.photos/seed/lib1/400/250" alt="无人区之路荒漠公路题材影片剧照" loading="lazy" width="400" height="250">
+          <div class="film-info">
+            <h3>无人区之路</h3>
+            <p>一段横穿戈壁的护送任务，让三个人在缺水、缺油、缺信任的环境中彼此试探。影片用大量实景与长镜头呈现荒原的时间感，台词克制，情绪集中在结尾爆发。</p>
+            <div class="meta-line"><span>剧情 / 公路</span><span>片长 118 分钟</span><span>评分 8.4</span></div>
+          </div>
+        </article>
+        <article class="film-item" data-cat="xu" data-name="第二部 续作 第二章">
+          <img src="https://picsum.photos/seed/lib2/400/250" alt="第二部系列续作影片剧照，人物对峙场面" loading="lazy" width="400" height="250">
+          <div class="film-info">
+            <h3>边城序章·第二部</h3>
+            <p>承接前作的人物关系，第二部把舞台从边城搬到更空旷的地带。剧本补足了两条支线的因果，也让原先的配角拥有了独立动机。适合按顺序连着看。</p>
+            <div class="meta-line"><span>剧情 / 系列续作</span><span>片长 132 分钟</span><span>评分 8.1</span></div>
+          </div>
+        </article>
+        <article class="film-item" data-cat="ju" data-name="风沙之下 剧集 单元剧">
+          <img src="https://picsum.photos/seed/lib3/400/250" alt="风沙之下单元剧集剧照，夜色中的车灯" loading="lazy" width="400" height="250">
+          <div class="film-info">
+            <h3>风沙之下（单元剧）</h3>
+            <p>六集单元结构，每两集讲完一次巡线人的遭遇。剧集在节奏上做了强化，单集结尾都有钩子，适合通勤间隙分段观看，不必担心记不住人物。</p>
+            <div class="meta-line"><span>悬疑 / 单元剧</span><span>共 6 集</span><span>评分 8.6</span></div>
+          </div>
+        </article>
+        <article class="film-item" data-cat="xin wuren" data-name="新上线 无垠之地 无人区新片">
+          <img src="https://picsum.photos/seed/lib4/400/250" alt="无垠之地无人区新上线影片剧照，晨雾中的公路" loading="lazy" width="400" height="250">
+          <div class="film-info">
+            <h3>无垠之地</h3>
+            <p>近期上线的无人区题材新片，摄影风格偏冷，配乐极简。故事围绕一桩失联事件展开，前半段铺陈细节，后半段逐步回收，适合喜欢慢热叙事的观众。</p>
+            <div class="meta-line"><span>剧情 / 新上线</span><span>片长 104 分钟</span><span>评分 7.9</span></div>
+          </div>
+        </article>
+        <article class="film-item" data-cat="xu ju" data-name="回声 第二部 剧集 续章">
+          <img src="https://picsum.photos/seed/lib5/400/250" alt="回声第二部剧集剧照，室内低光对话场景" loading="lazy" width="400" height="250">
+          <div class="film-info">
+            <h3>回声·第二部（剧集）</h3>
+            <p>延续第一部留下的悬念，第二部把调查线推进到新的地域。每集结尾附带下一集的前情提示，追剧时可以直接对照，减少来回翻找。</p>
+            <div class="meta-line"><span>悬疑 / 续章</span><span>共 8 集</span><span>评分 8.2</span></div>
+          </div>
+        </article>
+        <article class="film-item" data-cat="xin ju" data-name="新上线 长路归人 剧集">
+          <img src="https://picsum.photos/seed/lib6/400/250" alt="长路归人新上线剧集剧照，黄昏小镇街景" loading="lazy" width="400" height="250">
+          <div class="film-info">
+            <h3>长路归人（新剧集）</h3>
+            <p>公路题材与家庭叙事的结合，既有人物长途跋涉的物理过程，也有回到原点后的心理变化。台词密度不高，留白较多，适合安静地一集接一集看下去。</p>
+            <div class="meta-line"><span>剧情 / 新上线</span><span>共 5 集</span><span>评分 8.0</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="act like" id="likeBtn" aria-pressed="false">♥ 喜欢 <span id="likeCount">128</span></button>
+        <button class="act" id="collectBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">↗ 分享给好友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value -->
+  <section id="value">
+    <div class="container">
+      <div class="band">
+        <h2>影视在线无人区与二在线看，看的到底是什么体验</h2>
+        <p>好的在线观看体验不只取决于片源数量，更取决于能否在最短时间内找到对味的作品、能否稳定加载、能否在手机上顺手操作。我们把这三件事拆成可执行的细节，持续打磨。</p>
+        <div class="band-grid">
+          <div class="band-item">
+            <h3>分类清晰</h3>
+            <p>按题材、年份、系列与热度四层标签交叉归组，无人区题材与第二部续作各自独立成集，避免在长列表里反复翻找。</p>
+          </div>
+          <div class="band-item">
+            <h3>加载稳定</h3>
+            <p>多线路切换与自动择优，弱网环境下优先保证画面不卡顿，页面资源按需加载，减少首屏等待时间。</p>
+          </div>
+          <div class="band-item">
+            <h3>移动友好</h3>
+            <p>从导航折叠到筛选控件，全部按拇指操作距离设计。横屏观看时会自动调整信息层级，不遮挡画面。</p>
+          </div>
+          <div class="band-item">
+            <h3>信息完整</h3>
+            <p>每个条目给出片长、类别、简短剧情与看点提示，帮助你在点击之前就判断是否值得花两小时。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">片单资讯</span>
+        <h2>近期更新与专题动向</h2>
+        <p>以下是影视在线无人区与二在线看近期的内容更新记录与专题动向，包含新片上线、片单整理与功能调整，按时间倒序排列。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026.12.02</div>
+          <div>
+            <h3>无人区影像单元扩充至 46 部</h3>
+            <p>新增十部以荒原公路、边地小镇为背景的剧情片，并补充了每部影片的镜头语言提示，方便横向对比不同导演的处理方式。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.11.25</div>
+          <div>
+            <h3>系列续作专区上线观看顺序对照</h3>
+            <p>针对第二部及后续续作，提供完整的时间线对照表，标出前情提要位置，回看时可直接定位关键段落。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.11.16</div>
+          <div>
+            <h3>搜索筛选体验优化</h3>
+            <p>筛选结果支持即时提示与数量反馈，输入关键词后可以直接看到匹配到的条目数量，减少无效点击。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.11.08</div>
+          <div>
+            <h3>移动端导航与收藏状态同步改进</h3>
+            <p>折叠导航改为整行点击，收藏状态在刷新后仍保留当前会话内的标记，浏览连续片单时更省心。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于在线观看的几个疑问</h2>
+        <p>整理了观众最常提出的问题，内容围绕影视在线无人区与二在线看的内容组织与使用方式回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影视在线无人区与二在线看收录哪些类型的影片？<span>+</span></button>
+          <div class="faq-a"><p>以剧情长片、公路题材、现实主义作品与悬疑剧集为主，同时收录系列续作与第二部作品。每个条目都会标注类别与看点，便于按兴趣筛选。内容会持续更新，热门专题每周整理一次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">系列作品一定要从第一部开始看吗？<span>+</span></button>
+          <div class="faq-a"><p>不强制。多数续作在开头会给出简要前情，但人物关系与隐藏线索往往依赖第一部。我们的建议是先看前情提要，再按顺序观看，尤其是人物动机与结局反转相关的部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上观看会不会出现排版错乱？<span>+</span></button>
+          <div class="faq-a"><p>页面采用流式布局与媒体查询，按屏幕宽度自动调整。导航在小屏下折叠为可展开菜单，筛选控件与条目列表也会改为单列排布，图片始终限制在容器之内，不会撑破版面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">筛选和搜索的结果是实时的吗？<span>+</span></button>
+          <div class="faq-a"><p>是。输入片名或题材关键词后，数据库列会即时过滤并显示匹配数量；题材按钮与搜索条件可以叠加使用，未匹配到结果时会给出明确的空结果提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些页面会提示加载较慢？<span>+</span></button>
+          <div class="faq-a"><p>多与本地网络环境有关。页面已按需加载资源并压缩图片体积，若仍出现缓冲，可切换网络或稍后重试。线路巡检每天进行，异常节点会被自动剔除。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>影视在线无人区与二在线看</h3>
+        <p>聚合高清影视资源，提供无人区题材与系列续作等内容的在线观看指引。页面以清晰分类与稳定体验为核心，持续整理观众常看的片单。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">热门推荐</a></li>
+          <li><a href="#library">影视库</a></li>
+          <li><a href="#value">观看指南</a></li>
+          <li><a href="#news">片单资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题入口</h3>
+        <ul>
+          <li><a href="#library">无人区题材合集</a></li>
+          <li><a href="#library">第二部续作专区</a></li>
+          <li><a href="#library">本周新上线</a></li>
+          <li><a href="#hot">高分剧情长片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 影视在线无人区与二在线看</span>
+      <span>内容持续更新 · 页面数据更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 题材筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var items = document.querySelectorAll('.film-item');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat') || '';
+      var name = (item.getAttribute('data-name') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || cat.indexOf(currentCat) !== -1;
+      var qOk = !q || name.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(q || currentCat !== 'all'){
+      searchHint.textContent = '当前条件共匹配到 ' + shown + ' 个影视条目。';
+      searchHint.classList.add('show');
+    } else {
+      searchHint.classList.remove('show');
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentCat = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词完成筛选');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 129 : 128;
+    showToast(liked ? '感谢喜欢，已加入点赞记录' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var collectBtn = document.getElementById('collectBtn');
+  collectBtn.addEventListener('click', function(){
+    var on = collectBtn.classList.toggle('on');
+    collectBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    collectBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(on ? '已收藏本页，可在当前会话中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '影视在线无人区与二在线看，高清影视资源在线观看',
+        url: window.location.href
+      }).catch(function(){ showToast('分享已取消'); });
+    } else {
+      showToast('请复制链接后分享给好友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
