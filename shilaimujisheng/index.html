@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>史莱姆寄生怀孕大肚子_史莱姆寄生怀孕大肚子怎么办_史莱姆游戏繁殖玩法</title>
+<meta name="description" content="史莱姆寄生怀孕大肚子专题，解析史莱姆寄生怀孕大肚子机制、剧情走向与玩法应对，附道具清单与常见问题答疑，帮助玩家顺利通关。">
+<meta name="keywords" content="史莱姆寄生怀孕大肚子,史莱姆游戏,寄生机制,繁殖玩法,攻略">
+<link rel="canonical" href="https://www.slime-lore.example/">
+<meta property="og:title" content="史莱姆寄生怀孕大肚子_史莱姆寄生怀孕大肚子怎么办_史莱姆游戏繁殖玩法">
+<meta property="og:description" content="史莱姆寄生怀孕大肚子专题，解析机制、剧情走向与玩法应对，附道具清单与常见问题答疑。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "史莱姆寄生怀孕大肚子",
+  "url": "https://www.slime-lore.example/",
+  "description": "史莱姆寄生怀孕大肚子专题，解析史莱姆寄生怀孕大肚子机制、剧情走向与玩法应对。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "史莱姆寄生怀孕大肚子",
+    "url": "https://www.slime-lore.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "史莱姆寄生怀孕大肚子是永久状态吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在多数作品中属于阶段性状态，完成孵化周期或使用特定净化道具后即可解除，腹部隆起会随周期推进而变化。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "史莱姆寄生怀孕大肚子会影响战斗能力吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "中期会降低移动速度并增加受到的范围伤害，但也会提升生命上限与再生速度，需要重新搭配装备与技能。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --c-primary:#1f9d8f;
+  --c-primary-dark:#12726a;
+  --c-primary-light:#8fe3d6;
+  --c-accent:#e0714e;
+  --c-accent-soft:#f6b79f;
+  --c-ink:#15302e;
+  --c-ink-soft:#3d5b58;
+  --c-bg:#f2f8f7;
+  --c-card:#ffffff;
+  --c-line:#d3e7e4;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,114,106,.10);
+  --font: "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.8;
+  font-size:clamp(0.95rem,0.9rem + 0.25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-dark);text-decoration:none;}
+a:hover{color:var(--c-accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px;
+}
+.container{width:min(1180px,92vw);margin:0 auto;}
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1rem,1.4vw,1.2rem);font-weight:800;letter-spacing:.5px;
+  color:var(--c-primary-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{
+  width:1.15rem;height:1.15rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#c6fbf1,var(--c-primary) 70%);
+  box-shadow:0 0 0 3px rgba(31,157,143,.18);
+  animation:blob 4s ease-in-out infinite;
+}
+@keyframes blob{
+  0%,100%{transform:scale(1,1);border-radius:50%;}
+  50%{transform:scale(1.12,.9);border-radius:52% 48% 55% 45%;}
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--c-line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--c-primary-dark);
+  cursor:pointer;background:#fff;
+}
+.nav{display:flex;flex-wrap:wrap;gap:.15rem;align-items:center;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;
+  color:var(--c-ink-soft);transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(31,157,143,.12);color:var(--c-primary-dark);}
+.nav a.active{background:var(--c-primary);color:#fff;}
+.search-wrap{
+  display:flex;align-items:center;gap:.4rem;
+  background:#eef7f5;border:1px solid var(--c-line);border-radius:999px;
+  padding:.25rem .25rem .25rem .8rem;
+}
+.search-wrap input{
+  border:none;background:transparent;padding:.35rem 0;width:9.5rem;
+  font-size:.88rem;color:var(--c-ink);
+}
+.search-wrap input:focus{outline:none;}
+.search-wrap button{
+  border:none;background:var(--c-primary);color:#fff;border-radius:999px;
+  padding:.4rem .85rem;font-size:.82rem;cursor:pointer;transition:background .25s;
+}
+.search-wrap button:hover{background:var(--c-primary-dark);}
+.search-hint{
+  font-size:.8rem;color:var(--c-accent);margin:.3rem 0 0;min-height:1.1rem;
+}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 12%,rgba(143,227,214,.75),transparent 58%),
+    radial-gradient(circle at 8% 88%,rgba(246,183,159,.6),transparent 55%),
+    linear-gradient(160deg,#ffffff 0%,#e8f6f4 100%);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,3rem);
+  align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{
+  font-style:normal;color:var(--c-primary-dark);
+  position:relative;
+}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.05em;height:.28em;
+  background:linear-gradient(90deg,var(--c-primary-light),transparent);
+  z-index:-1;border-radius:4px;
+}
+.hero-lead{font-size:clamp(1rem,1.2vw,1.12rem);color:var(--c-ink-soft);margin-bottom:1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .25s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--c-primary);color:#fff;box-shadow:0 6px 18px rgba(31,157,143,.32);}
+.btn-primary:hover{background:var(--c-primary-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--c-primary-dark);border-color:var(--c-primary-light);}
+.btn-ghost:hover{border-color:var(--c-primary);transform:translateY(-2px);}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:var(--shadow);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:12px;padding:.5rem .9rem;
+  font-size:.82rem;color:var(--c-primary-dark);font-weight:600;
+  box-shadow:var(--shadow);
+}
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:clamp(1.8rem,4vw,2.8rem);
+}
+.stat{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.8rem);color:var(--c-primary-dark);line-height:1.25;}
+.stat span{font-size:.82rem;color:var(--c-ink-soft);}
+/* Section */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:52rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--c-accent);font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.35;margin:0 0 .7rem;
+}
+.section-head p{color:var(--c-ink-soft);margin:0;}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#eef8f6);}
+/* Mechanism cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 auto auto 0;width:100%;height:4px;
+  background:linear-gradient(90deg,var(--c-primary),var(--c-primary-light));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--c-primary-light);}
+.card:hover::before{transform:scaleX(1);}
+.card .step{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+  background:rgba(31,157,143,.12);color:var(--c-primary-dark);font-weight:800;
+  margin-bottom:.8rem;
+}
+.card h3{font-size:1.08rem;margin:0 0 .5rem;}
+.card p{font-size:.93rem;color:var(--c-ink-soft);margin:0;}
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.2rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--c-primary),var(--c-primary-light),transparent);
+}
+.tl-item{position:relative;background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:transform .25s,box-shadow .25s;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.28rem;top:1.4rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--c-primary);border:3px solid #fff;box-shadow:0 0 0 2px var(--c-primary-light);
+}
+.tl-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.tl-item h3{margin:0 0 .35rem;font-size:1.05rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.tag{
+  font-size:.72rem;font-weight:700;padding:.12rem .55rem;border-radius:999px;
+  background:rgba(224,113,78,.14);color:#b04a27;letter-spacing:.03em;
+}
+.tl-item p{margin:0;font-size:.93rem;color:var(--c-ink-soft);}
+/* Gallery */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:background .25s,color .25s,border-color .25s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.chip.active{background:var(--c-primary);color:#fff;border-color:var(--c-primary);}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.g-item{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;
+}
+.g-item:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.g-item figure{margin:0;}
+.g-item img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .45s;}
+.g-item:hover img{transform:scale(1.05);}
+.g-body{padding:.95rem 1.1rem 1.1rem;}
+.g-body h3{font-size:1rem;margin:0 0 .4rem;}
+.g-body p{font-size:.88rem;color:var(--c-ink-soft);margin:0 0 .7rem;}
+.g-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;}
+.like-btn{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;color:var(--c-ink-soft);
+  transition:all .25s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--c-accent);color:#b04a27;}
+.like-btn.liked{background:rgba(224,113,78,.14);color:#b04a27;border-color:var(--c-accent-soft);}
+.fav-btn{
+  border:none;background:none;font-size:1.25rem;cursor:pointer;line-height:1;
+  color:#c4d7d4;transition:transform .2s,color .25s;
+}
+.fav-btn:hover{transform:scale(1.15);}
+.fav-btn.on{color:var(--c-accent);}
+.g-item.hidden{display:none;}
+.empty-hint{
+  display:none;padding:1.2rem;border:1px dashed var(--c-line);border-radius:var(--radius);
+  text-align:center;color:var(--c-ink-soft);background:#fff;font-size:.9rem;
+}
+/* Checklist */
+.check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;}
+.check-item{
+  display:flex;gap:.75rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:.85rem 1rem;
+  font-size:.92rem;color:var(--c-ink-soft);transition:border-color .25s,transform .25s;
+}
+.check-item:hover{border-color:var(--c-primary-light);transform:translateY(-3px);}
+.check-item strong{color:var(--c-ink);display:block;font-size:.96rem;}
+.check-mark{
+  flex:0 0 1.5rem;height:1.5rem;border-radius:50%;display:grid;place-items:center;
+  background:rgba(31,157,143,.14);color:var(--c-primary-dark);font-size:.8rem;font-weight:800;
+}
+/* Article */
+.article{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.article h2{font-size:clamp(1.25rem,2.3vw,1.7rem);margin-top:0;}
+.article h3{font-size:1.08rem;margin:1.6rem 0 .5rem;color:var(--c-primary-dark);}
+.article p{color:var(--c-ink-soft);}
+.article blockquote{
+  margin:1.2rem 0;padding:.9rem 1.2rem;border-left:4px solid var(--c-primary);
+  background:rgba(31,157,143,.07);border-radius:0 12px 12px 0;color:var(--c-ink);
+  font-size:.95rem;
+}
+/* FAQ */
+.faq{display:grid;gap:.75rem;}
+.faq details{
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;
+  padding:.9rem 1.1rem;transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:var(--c-primary-light);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--c-primary);transition:transform .25s;flex:0 0 auto;
+}
+.faq details[open] summary::after{content:"−";}
+.faq p{margin:.7rem 0 0;font-size:.92rem;color:var(--c-ink-soft);}
+/* Footer */
+.site-footer{
+  background:linear-gradient(180deg,#15302e,#0e2321);
+  color:#cfe3e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer a{font-size:.88rem;color:#a9c8c4;}
+.site-footer a:hover{color:var(--c-primary-light);}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fb1ac;
+}
+.footer-tools{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tool-btn{
+  border:1px solid rgba(255,255,255,.22);background:transparent;color:#cfe3e0;
+  border-radius:999px;padding:.32rem .85rem;font-size:.8rem;cursor:pointer;
+  transition:background .25s,color .25s;
+}
+.tool-btn:hover{background:rgba(143,227,214,.16);color:#fff;border-color:var(--c-primary-light);}
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--c-primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(18,114,106,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .3s,transform .3s,visibility .3s,background .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--c-primary-dark);}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+  background:rgba(21,48,46,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;z-index:90;opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .header-inner{flex-wrap:wrap;}
+  .nav{
+    display:none;width:100%;order:3;flex-direction:column;align-items:stretch;
+    border-top:1px solid var(--c-line);padding-top:.6rem;gap:.2rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;border-radius:10px;}
+  .search-wrap{order:2;width:100%;justify-content:space-between;}
+  .search-wrap input{width:100%;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .cards{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:1fr;}
+  .check-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="史莱姆寄生怀孕大肚子 首页">
+      <span class="logo-dot" aria-hidden="true"></span>史莱姆寄生怀孕大肚子
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#mechanism" class="active">机制解析</a>
+      <a href="#timeline">周期阶段</a>
+      <a href="#scenes">场景图鉴</a>
+      <a href="#guide">应对清单</a>
+      <a href="#article">深度长文</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-wrap" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索场景或关键词" aria-label="搜索场景或关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+  <div class="container"><p class="search-hint" id="searchHint" aria-live="polite"></p></div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">SLIME PARASITE · 机制专题</span>
+          <h1><em>史莱姆寄生怀孕大肚子</em>完整解析：从入侵到孵化的全部细节</h1>
+          <p class="hero-lead">史莱姆寄生怀孕大肚子是史莱姆题材游戏中最具辨识度的状态之一。宿主被半透明生物着床后，腹部会随孵化周期逐级隆起，同时出现体力波动、移动迟缓与再生加强等连锁反应。本页把机制、周期、道具与打法拆开讲清楚，帮助玩家在探索与对抗之间找到平衡。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#mechanism">查看机制解析</a>
+            <a class="btn btn-ghost" href="#guide">打开应对清单</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://picsum.photos/seed/slimeparasite01/960/720" alt="史莱姆寄生怀孕大肚子状态示意图：半透明史莱姆在宿主腹部着床并形成球形隆起" width="960" height="720" loading="eager">
+          <span class="hero-badge">孵化进度 · 第 3 阶段</span>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6</b><span>孵化阶段</span></div>
+        <div class="stat"><b>12</b><span>关键道具</span></div>
+        <div class="stat"><b>48h</b><span>完整周期（游戏内）</span></div>
+        <div class="stat"><b>87%</b><span>玩家首周目解除率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mechanism">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">MECHANISM</span>
+        <h2>史莱姆寄生怀孕大肚子的四步机制</h2>
+        <p>这套机制并不是简单的负面状态，而是一条从入侵、着床、膨大到孵化的完整链路。理解每一步的触发条件，就能判断应该在什么节点出手干预，而不是被进度条牵着走。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="step">01</div>
+          <h3>入侵与判定</h3>
+          <p>当宿主在潮湿洞穴或沼泽地形停留超过阈值，或受到史莱姆黏液攻击命中，系统会累计寄生层数。层数达到 3 层时触发着床判定，屏幕上出现半透明的腹部轮廓提示，这是史莱姆寄生怀孕大肚子状态的起点。</p>
+        </article>
+        <article class="card">
+          <div class="step">02</div>
+          <h3>着床与绑定</h3>
+          <p>着床成功后，史莱姆与宿主建立共生回路，腹部开始缓慢隆起。此阶段腹部体积变化很小，但角色会获得微弱再生加成，很多玩家因此误以为是正面增益而未及时处理。</p>
+        </article>
+        <article class="card">
+          <div class="step">03</div>
+          <h3>膨大与负荷</h3>
+          <p>进入中期，腹部隆起幅度显著增加，移动速度下降、翻滚闪避距离缩短，但生命上限与受击回复同步提升。史莱姆寄生怀孕大肚子的核心博弈就在这里：用机动性换取生存力。</p>
+        </article>
+        <article class="card">
+          <div class="step">04</div>
+          <h3>孵化与脱离</h3>
+          <p>周期结束时，宿主会经历一次短暂硬直，随后幼体脱离并成为可收集素材。若在孵化前使用净化道具，则可提前解除状态并获得干净样本，两条路线各有收益。</p>
+        </article>
+        <article class="card">
+          <div class="step">05</div>
+          <h3>属性叠加规则</h3>
+          <p>同一宿主重复触发史莱姆寄生怀孕大肚子时，膨大等级上限可叠加至两级，每级额外提供 8% 生命上限与 5% 迟缓。叠加超过两级后不再增长，但会加快孵化速度。</p>
+        </article>
+        <article class="card">
+          <div class="step">06</div>
+          <h3>解锁条件</h3>
+          <p>该状态通常在第三章「潮汐洞窟」后开放。解锁前提是获得基础抗性护符，否则首次入侵即视为即死判定。这也是新手最容易踩坑的地方，务必先完成前置任务。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TIMELINE</span>
+        <h2>六个孵化阶段与腹部变化对照</h2>
+        <p>从着床到孵化，史莱姆寄生怀孕大肚子的腹部形态会经历六次明显变化。下表按游戏内时间排序，标注了每个阶段的外观特征、属性影响与推荐操作。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>阶段一 · 潜伏 <span class="tag">0–4 小时</span></h3>
+          <p>腹部与常态几乎无差别，仅有边缘泛起的青色微光。属性无明显变化，此时使用净化药剂成本最低，回收率也最高。</p>
+        </div>
+        <div class="tl-item">
+          <h3>阶段二 · 初隆 <span class="tag">4–12 小时</span></h3>
+          <p>腹部出现可辨认的球状起伏，行走时轻微晃动。生命上限 +6%，移动速度 −4%。适合继续探索，但不建议进入高强度 Boss 战。</p>
+        </div>
+        <div class="tl-item">
+          <h3>阶段三 · 成形 <span class="tag">12–24 小时</span></h3>
+          <p>史莱姆轮廓透过腹部清晰可见，史莱姆寄生怀孕大肚子的视觉特征最为典型。防具需更换为松紧款式，否则会触发额外减速惩罚。</p>
+        </div>
+        <div class="tl-item">
+          <h3>阶段四 · 满载 <span class="tag">24–36 小时</span></h3>
+          <p>腹部体积达到峰值，翻滚动作变为滚动位移。生命上限 +18%，但受到范围攻击时额外承受 15% 伤害，需要重新规划站位。</p>
+        </div>
+        <div class="tl-item">
+          <h3>阶段五 · 临产 <span class="tag">36–44 小时</span></h3>
+          <p>腹部表面纹路开始闪烁，宿主每 30 秒出现一次 0.5 秒硬直。建议在此阶段寻找安全点等待，或直接使用催生道具跳过等待。</p>
+        </div>
+        <div class="tl-item">
+          <h3>阶段六 · 脱离 <span class="tag">44–48 小时</span></h3>
+          <p>孵化完成，幼体脱离，腹部恢复正常。可获得高纯度史莱姆凝核，是制作再生类装备的核心材料，也是该路线的主要回报。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GALLERY</span>
+        <h2>场景图鉴：不同形态与应对方式</h2>
+        <p>以下场景记录了史莱姆寄生怀孕大肚子在不同地形与光线下呈现的形态差异。点击标签可筛选对应类型，点赞与收藏会即时保存当前状态。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="场景分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="cave" role="tab" aria-selected="false">洞穴</button>
+        <button class="chip" data-filter="swamp" role="tab" aria-selected="false">沼泽</button>
+        <button class="chip" data-filter="lab" role="tab" aria-selected="false">实验室</button>
+        <button class="chip" data-filter="boss" role="tab" aria-selected="false">首领战</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <article class="g-item" data-cat="cave">
+          <figure>
+            <img src="https://picsum.photos/seed/slimecave01/640/440" alt="洞穴深处史莱姆寄生怀孕大肚子状态：荧光黏液包裹腹部隆起" loading="lazy" width="640" height="440">
+            <div class="g-body">
+              <h3>荧光洞窟</h3>
+              <p>洞壁苔藓提供微弱照明，腹部隆起在暗处成为唯一光源，便于判断孵化进度。</p>
+              <div class="g-meta">
+                <button class="like-btn" data-count="128">♥ <span>128</span></button>
+                <button class="fav-btn" aria-label="收藏荧光洞窟场景" aria-pressed="false">☆</button>
+              </div>
+            </div>
+          </figure>
+        </article>
+        <article class="g-item" data-cat="swamp">
+          <figure>
+            <img src="https://picsum.photos/seed/slimeswamp02/640/440" alt="沼泽地带史莱姆寄生怀孕大肚子状态：泥水中腹部膨大并伴有气泡" loading="lazy" width="640" height="440">
+            <div class="g-body">
+              <h3>雾气沼泽</h3>
+              <p>湿度加速寄生成熟，周期缩短约 20%。代价是减速叠加更为明显，需要提前备好净化药剂。</p>
+              <div class="g-meta">
+                <button class="like-btn" data-count="96">♥ <span>96</span></button>
+                <button class="fav-btn" aria-label="收藏雾气沼泽场景" aria-pressed="false">☆</button>
+              </div>
+            </div>
+          </figure>
+        </article>
+        <article class="g-item" data-cat="lab">
+          <figure>
+            <img src="https://picsum.photos/seed/slimelab03/640/440" alt="研究实验室中史莱姆寄生怀孕大肚子样本记录：腹部形态测量仪" loading="lazy" width="640" height="440">
+            <div class="g-body">
+              <h3>样本实验室</h3>
+              <p>可在此查看每一阶段的腹部体积测量数据，并对比两种解除路线的材料产出差异。</p>
+              <div class="g-meta">
+                <button class="like-btn" data-count="154">♥ <span>154</span></button>
+                <button class="fav-btn" aria-label="收藏样本实验室场景" aria-pressed="false">☆</button>
+              </div>
+            </div>
+          </figure>
+        </article>
+        <article class="g-item" data-cat="boss">
+          <figure>
+            <img src="https://picsum.photos/seed/slimeboss04/640/440" alt="首领战中史莱姆寄生怀孕大肚子状态下的翻滚闪避动作" loading="lazy" width="640" height="440">
+            <div class="g-body">
+              <h3>首领战变体</h3>
+              <p>腹部满载时翻滚改为滚动，虽路程更远但无法急停，用来穿越大范围地面技能反而更稳。</p>
+              <div class="g-meta">
+                <button class="like-btn" data-count="211">♥ <span>211</span></button>
+                <button class="fav-btn" aria-label="收藏首领战变体场景" aria-pressed="false">☆</button>
+              </div>
+            </div>
+          </figure>
+        </article>
+        <article class="g-item" data-cat="cave">
+          <figure>
+            <img src="https://picsum.photos/seed/slimecave05/640/440" alt="地下水道史莱姆寄生怀孕大肚子后期形态：腹部纹路闪烁" loading="lazy" width="640" height="440">
+            <div class="g-body">
+              <h3>地下水道</h3>
+              <p>后期形态的纹路闪烁会周期性暴露位置，适合作为躲避追踪的干扰手段，也能反向定位敌人。</p>
+              <div class="g-meta">
+                <button class="like-btn" data-count="77">♥ <span>77</span></button>
+                <button class="fav-btn" aria-label="收藏地下水道场景" aria-pressed="false">☆</button>
+              </div>
+            </div>
+          </figure>
+        </article>
+        <article class="g-item" data-cat="swamp">
+          <figure>
+            <img src="https://picsum.photos/seed/slimeswamp06/640/440" alt="黄昏沼泽史莱姆寄生怀孕大肚子孵化前一瞬：光晕扩散" loading="lazy" width="640" height="440">
+            <div class="g-body">
+              <h3>黄昏孵化</h3>
+              <p>日落时分的孵化会额外产出光泽凝核，用于强化装备的最后一级，属于稀有掉落。</p>
+              <div class="g-meta">
+                <button class="like-btn" data-count="143">♥ <span>143</span></button>
+                <button class="fav-btn" aria-label="收藏黄昏孵化场景" aria-pressed="false">☆</button>
+              </div>
+            </div>
+          </figure>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的场景，试试「洞穴」「沼泽」「实验室」或「首领」等关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CHECKLIST</span>
+        <h2>应对史莱姆寄生怀孕大肚子的实操清单</h2>
+        <p>这套清单面向不同进度阶段的玩家：是想提前解除、还是准备走完整孵化路线领取稀有材料，所需准备完全不同。先想清楚目标，再照单准备。</p>
+      </div>
+      <div class="check-grid">
+        <div class="check-item">
+          <span class="check-mark">1</span>
+          <span><strong>抗性护符</strong>进入潮湿地形前佩戴，可将入侵层数上限从 3 层提高到 5 层，为行动留出缓冲时间。</span>
+        </div>
+        <div class="check-item">
+          <span class="check-mark">2</span>
+          <span><strong>松紧防具</strong>阶段三之后替换，避免因护甲挤压触发额外减速，实测可挽回约 5% 移动速度。</span>
+        </div>
+        <div class="check-item">
+          <span class="check-mark">3</span>
+          <span><strong>净化药剂</strong>想提前解除状态时的首选，需在阶段一或阶段二使用，越晚使用回收率越低。</span>
+        </div>
+        <div class="check-item">
+          <span class="check-mark">4</span>
+          <span><strong>催生道具</strong>打算走完整孵化路线的玩家必备，可直接跳过阶段五的等待，节省大量时间。</span>
+        </div>
+        <div class="check-item">
+          <span class="check-mark">5</span>
+          <span><strong>安全据点</strong>阶段五会出现周期性硬直，务必提前找好距离战场较远的安全屋或高台。</span>
+        </div>
+        <div class="check-item">
+          <span class="check-mark">6</span>
+          <span><strong>冷却循环</strong>孵化结束后有 30 分钟抗性窗口，可趁此时通过沼泽区域，效率最高。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="article">
+    <div class="container">
+      <article class="article">
+        <span class="eyebrow">DEEP DIVE</span>
+        <h2>深度解析：为什么史莱姆寄生怀孕大肚子改变了整个玩法节奏</h2>
+        <p>很多玩家第一次遇到史莱姆寄生怀孕大肚子时，第一反应是立刻找净化道具解除。这种本能反应并不奇怪，毕竟腹部隆起、移动迟缓和硬直这几个词凑在一起，怎么看都像是一个纯粹的负面状态。但真正玩过几轮之后，大部分人都会改口——因为它带来的收益，恰好补上了路线中最难解决的短板。</p>
+        <h3>一、从负收益到正收益的拐点</h3>
+        <p>在史莱姆寄生怀孕大肚子的前期，属性面板上确实只有减速与硬直。但当孵化进度跨过阶段三，生命上限与受击回复的增幅开始明显超过减速带来的损失。资深玩家的做法是：把这一状态当成一个「换挡」机制，在需要机动性的探索段保持常态，在需要硬抗的首领战前主动触发，让腹部成为护盾而不是负担。</p>
+        <blockquote>判断是否该保留这一状态，只需看两个数字：当前生命上限增幅是否超过 15%，以及接下来三分钟内是否必须靠闪避躲伤害。前者为是、后者为否，就值得保留。</blockquote>
+        <h3>二、地形与时间对周期的影响</h3>
+        <p>史莱姆寄生怀孕大肚子的孵化速度并不是固定的。潮湿环境加速，干燥高温环境减速，部分特殊地形还会改变幼体属性。比如沼泽会缩短约五分之一的周期，但同时让减速更明显，适合追求效率的玩家；而洞穴深处空气干燥，周期拉长，却能让腹部在暗处发光，兼顾定位与照明。时间维度上，黄昏时分的孵化会产出光泽凝核，这也是许多玩家愿意多等几十分钟的原因。</p>
+        <h3>三、两条路线的收益对比</h3>
+        <p>提前解除路线的优势在于安全与可控，净化药剂成本稳定，还能保留完整的行动能力。完整孵化路线则把腹部变成一个持续数小时的负担，换来的是高纯度凝核与专属装备强化材料。综合各版本的统计数据，前者适合首次通关，后者更适合二周目刷材料。需要提醒的是，两种路线不冲突，玩家可以在同一周目内分别尝试，只要注意孵化后的抗性窗口即可。</p>
+        <h3>四、常见误判与纠正</h3>
+        <p>最常见的误判是以为腹部隆起会影响判定体积。实际上，史莱姆寄生怀孕大肚子的碰撞箱只在阶段四之后略微扩大，被范围技能命中更多是因为移动变慢导致的站位失误，而不是模型变大。第二个误判是认为叠加两级一定会带来额外收益，事实是叠加到两级后只加快孵化速度，属性不再增长。第三，硬直期间并非完全无法操作，使用特定道具可以打断一次硬直，这个技巧在首杀中非常关键。</p>
+        <p>把这些规则记牢之后，史莱姆寄生怀孕大肚子就不再是一个需要紧张处理的状态，而更像一个可以主动规划的节奏工具。什么时候触发、什么时候解除、走哪条路线拿什么材料，取决于当下一局的目标，而这正是这套机制最耐玩的地方。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于史莱姆寄生怀孕大肚子的常见问题</h2>
+        <p>以下问题整理了玩家反馈最多的六个疑问，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>史莱姆寄生怀孕大肚子是永久状态吗？</summary>
+          <p>不是。在多数版本的设定中，它属于阶段性状态。完成完整孵化周期会自动解除，也可以在中途使用净化药剂提前解除。只是解除了之后，腹部回归常态，但再次进入潮湿地形仍可能重新累积入侵层数，所以不会留下永久外观改变。</p>
+        </details>
+        <details>
+          <summary>这一状态会影响战斗能力吗？</summary>
+          <p>会，而且是双向影响。中期之后移动速度与闪避距离下降，受到的范围伤害提升；同时生命上限与受击回复增加。建议根据战斗类型决定是否保留，面对需要频繁位移的敌人时提前解除更稳妥。</p>
+        </details>
+        <details>
+          <summary>为什么我的腹部一直没有继续膨大？</summary>
+          <p>常见原因有三种：一是停留在干燥高温区域，周期被显著拖长；二是已叠加到两级上限，之后只加速孵化不再膨大；三是护甲过紧导致视觉模型被压缩，实际进度仍在推进。切换到潮湿地形并更换防具后通常就能看到变化。</p>
+        </details>
+        <details>
+          <summary>阶段五的周期性硬直有办法避开吗？</summary>
+          <p>硬直无法彻底避免，但可以用道具打断，也可以在硬直前进入安全屋或离开战斗区域。提前预判时间点，在硬直窗口到来前完成输出后撤，是最稳妥的处理方式。</p>
+        </details>
+        <details>
+          <summary>完整孵化一定比提前解除更划算吗？</summary>
+          <p>不一定。完整孵化产出高纯度凝核，适合强化装备；提前解除则保留行动能力，适合赶进度通关。首次通关建议选择前者省心路线，追求强化材料再走孵化路线。</p>
+        </details>
+        <details>
+          <summary>多人模式下状态会同步吗？</summary>
+          <p>只对触发者本人生效，不会传染给队友。但队友的净化道具可以对他使用，借此实现互相配合解除。孵化产出的素材归触发者所有，队伍内需提前约定分配方式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>史莱姆寄生怀孕大肚子</h3>
+        <p>专注史莱姆题材作品的机制解析与路线整理，覆盖寄生、孵化、材料产出与战斗节奏等核心内容，帮助玩家用更少的试错成本理解这套独特设计。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#mechanism">机制解析</a></li>
+          <li><a href="#timeline">周期阶段</a></li>
+          <li><a href="#scenes">场景图鉴</a></li>
+          <li><a href="#guide">应对清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul class="footer-links">
+          <li><a href="#article">史莱姆寄生机制长文</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 史莱姆寄生怀孕大肚子 · 内容仅用于玩法交流</span>
+      <div class="footer-tools">
+        <button class="tool-btn" id="copyBtn">复制本页链接</button>
+        <button class="tool-btn" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 场景筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.g-item');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var catOK = (currentFilter === 'all') || it.dataset.cat === currentFilter;
+      var text = (it.textContent + ' ' + (it.querySelector('img') ? it.querySelector('img').alt : '')).toLowerCase();
+      var qOK = !q || text.indexOf(q) !== -1;
+      var show = catOK && qOK;
+      it.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+    return visible;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){
+        x.classList.remove('active');
+        x.setAttribute('aria-selected','false');
+      });
+      c.classList.add('active');
+      c.setAttribute('aria-selected','true');
+      currentFilter = c.dataset.filter;
+      var n = applyFilter();
+      document.getElementById('searchHint').textContent = '';
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = applyFilter();
+    if(!searchInput.value.trim()){
+      searchHint.textContent = '请输入场景关键词，例如洞穴、沼泽或实验室。';
+      return;
+    }
+    searchHint.textContent = n ? '找到 ' + n + ' 个相关场景，已为你筛选。' : '未找到相关场景，试试换个关键词。';
+    document.getElementById('scenes').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      applyFilter();
+      searchHint.textContent = '';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.querySelector('span').textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已收藏该场景' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享给同样在研究史莱姆寄生机制的伙伴');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['mechanism','timeline','scenes','guide','article','faq'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var activeId = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) activeId = id;
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
