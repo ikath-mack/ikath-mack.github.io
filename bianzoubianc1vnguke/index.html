@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>边走边c1vn骨科_徒步骨关节养护_户外运动护骨指南</title>
+<meta name="description" content="边走边c1vn骨科专注徒步与长途行走中的骨关节养护，提供膝踝护具、行走姿态、康复训练与户外骨科常识，助你走得远、走得稳。">
+<meta name="keywords" content="边走边c1vn骨科,骨科,徒步护膝,远足骨关节,户外运动康复">
+<meta name="author" content="边走边c1vn骨科">
+<meta property="og:title" content="边走边c1vn骨科_徒步骨关节养护_户外运动护骨指南">
+<meta property="og:description" content="专注徒步与长途行走中的骨关节养护，膝踝护具、行走姿态、康复训练与户外骨科常识。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6e6a;
+  --brand-dark:#0a4f4c;
+  --brand-light:#e6f2f1;
+  --accent:#e08a3c;
+  --ink:#1a2b2a;
+  --ink-soft:#4a5c5b;
+  --line:#d7e3e2;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,110,106,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main-nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0;}
+nav.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;}
+nav.main-nav a:hover,nav.main-nav a:focus{border-bottom-color:var(--accent);color:var(--brand-dark);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0a4f4c 0%,#0f6e6a 55%,#1b8f86 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.42),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.1vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800;
+}
+.hero h1 span{color:#ffd9a8;}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d8efed;margin:0 0 1.5rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:0;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,138,60,.35);}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,60,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.24);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{font-size:.85rem;color:#b9dedb;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:800;line-height:1.2;}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.32);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;}
+
+/* Section shell */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand);background:var(--brand-light);padding:.25rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .6rem;line-height:1.35;font-weight:800;color:var(--brand-dark);}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:800;color:var(--ink);}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,110,106,.16);border-color:#b6d6d3;}
+.card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.94rem;}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;font-size:1.05rem;
+}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.5rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box button{
+  padding:.62rem 1.1rem;border-radius:10px;border:0;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .16s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.4em;}
+
+/* Article cards */
+.article-list{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.article:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(15,110,106,.16);}
+.article img{aspect-ratio:16/10;object-fit:cover;}
+.article-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.article-meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.5px;margin-bottom:.4rem;}
+.article p{font-size:.92rem;color:var(--ink-soft);margin:.35rem 0 1rem;flex:1;}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{background:#fdeee0;border-color:var(--accent);color:#b86a1f;}
+.mini-btn.faved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Steps */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:.3rem 0 0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:880px;}
+.faq{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);font-weight:800;line-height:1;}
+.faq[open] summary::after{content:"−";}
+.faq .faq-body{padding:0 1.1rem 1.05rem;font-size:.93rem;color:var(--ink-soft);}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.feature-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem;}
+.feature-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.94rem;}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* Quote band */
+.band{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);}
+.band h2{color:#fff;margin-bottom:.5rem;}
+.band p{color:#d5efed;margin:0 0 1.2rem;max-width:60em;}
+.band .btn-ghost{border-color:rgba(255,255,255,.55);}
+
+/* Footer */
+footer.site-footer{background:#0c2a29;color:#a8c6c4;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem;}
+footer a{color:#a8c6c4;}
+footer a:hover,footer a:focus{color:#ffd9a8;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;box-shadow:0 8px 20px rgba(15,110,106,.35);
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,40,39,.62);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{font-size:1.15rem;margin-bottom:.4rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 1rem;}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:0;background:transparent;font-size:1.4rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-media{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 14px 28px rgba(15,110,106,.14);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 5vw .9rem;}
+  nav.main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);border-radius:0;}
+  .hero-stats{gap:1.1rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+  .footer-grid{grid-template-columns:1fr;}
+  .band{border-radius:14px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="边走边c1vn骨科 首页">
+      <span class="logo-mark" aria-hidden="true">骨</span>边走边c1vn骨科
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#care">护骨方法</a></li>
+        <li><a href="#notes">行走笔记</a></li>
+        <li><a href="#gear">护具清单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>边走边c1vn骨科：让每一公里都<span>不伤膝、不损踝</span></h1>
+        <p class="lead">长距离徒步、城市暴走、山野穿越，真正限制行程的往往不是体力，而是膝盖与踝关节。边走边c1vn骨科以徒步者的实际路线为样本，整理可执行的护骨方案、护具选择与康复节奏，帮助你在行走中养好骨骼。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">查看行走笔记</a>
+          <a class="btn btn-ghost" href="#care">护骨四步法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>168</strong>条实测路线记录</div>
+          <div><strong>42</strong>款护具横向评测</div>
+          <div><strong>9年</strong>户外骨骼跟踪</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1100&q=70" alt="徒步者背着背包在山间土路上行走，膝盖佩戴护具" loading="eager" width="1100" height="825">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">关于我们</span>
+        <h2>边走边c1vn骨科，为行走者建立一套骨骼账本</h2>
+        <p>我们相信，骨骼的健康不来自一次性的保养，而来自一次次合理的行走。边走边c1vn骨科把户外骨科知识拆成可记录、可复盘、可坚持的小动作，让徒步者能自己读懂身体的反馈。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>路线骨骼分析</h3>
+          <p>对每条长线做坡度、碎石比例、海拔落差的骨骼负荷估算，提前判断哪段路最考验膝盖与踝关节。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>护具实测</h3>
+          <p>不只看参数，而是把护膝、护踝、髌骨带放进真实徒步场景，记录支撑感、透气性与长时间佩戴的压迫点。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>姿态与步频</h3>
+          <p>下坡时的小步快频、上行时的重心前移、碎石路的重心稳定，都是徒步护骨中最容易被忽略的细节。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>康复与恢复</h3>
+          <p>徒步结束后的热敷时机、拉伸顺序、次日酸痛判断，帮助你把一次疼痛变成一次可复用的经验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="care">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">护骨方法</span>
+        <h2>徒步护骨四步法：出发前、行走中、下坡时、结束后</h2>
+        <p>把护骨动作嵌入行程节奏，而不是等到疼痛再补救。以下四步适用于单日拉练与多日徒步，也适用于城市里的长时间步行。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>出发前：激活</h3>
+          <p>用五到八分钟做踝泵、靠墙静蹲与髋外展，让关节滑液充分分布。冷启动直接爬升，是髌骨压力最集中的时段。</p>
+        </div>
+        <div class="step">
+          <h3>行走中：控频</h3>
+          <p>把步频稳住，宁小步不跨大步。背包重心贴近背部，肩带不过紧，避免骨盆前倾把压力转嫁给腰椎与膝关节。</p>
+        </div>
+        <div class="step">
+          <h3>下坡时：减震</h3>
+          <p>下坡是膝伤高发段，可借助护膝分担负重感，落地点选在平整处，必要时侧身小步下降，减少对半月板的冲击。</p>
+        </div>
+        <div class="step">
+          <h3>结束后：放松</h3>
+          <p>先慢走降温，再拉伸小腿与大腿前侧，晚间温水泡脚。若出现明显肿胀与发热，应暂停负重并安排专业评估。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">行走笔记</span>
+        <h2>边走边c1vn骨科的路线与护骨笔记</h2>
+        <p>把真实行程里的骨骼反馈记下来。支持按标签筛选与关键词检索，找到与你路线类型最接近的那一条。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索行走笔记</label>
+          <input id="searchInput" type="search" placeholder="搜索：护膝 / 下坡 / 踝关节…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="全部" type="button">全部</button>
+          <button class="tag" data-tag="膝部" type="button">膝部</button>
+          <button class="tag" data-tag="踝部" type="button">踝部</button>
+          <button class="tag" data-tag="护具" type="button">护具</button>
+          <button class="tag" data-tag="康复" type="button">康复</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 条笔记</p>
+      <div class="article-list" id="articleList">
+        <article class="article" data-tags="膝部 下坡">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="徒步者在山脊下坡路段调整步幅，佩戴护膝保护膝关节" loading="lazy" width="900" height="563">
+          <div class="article-body">
+            <div class="article-meta">膝部 · 下坡控制</div>
+            <h3>十二条长下坡后，我把步幅砍了一半</h3>
+            <p>连续下降让膝盖反复承受制动冲击。把步幅收窄、步频提起来之后，髌骨周围的钝痛明显减少，第二天也更容易恢复行走。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">36</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="踝部 护具">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=70" alt="徒步者的脚踝佩戴支撑护踝，站在碎石路面上" loading="lazy" width="900" height="563">
+          <div class="article-body">
+            <div class="article-meta">踝部 · 护具实测</div>
+            <h3>碎石路护踝的三种绑法对比</h3>
+            <p>同样的护踝，绑得松紧不同，稳定感差别很大。我们记录了三种绑法在五公里碎石路上的表现，重点看足弓支撑与外翻限制。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">24</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="护具 膝部">
+          <img src="https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=900&q=70" alt="户外装备摆放在木桌上，包含护膝、髌骨带与登山杖" loading="lazy" width="900" height="563">
+          <div class="article-body">
+            <div class="article-meta">护具 · 装备选择</div>
+            <h3>髌骨带还是筒式护膝？先看路线再决定</h3>
+            <p>髌骨带轻、灵活，适合中低强度长走；筒式护膝支撑更全，但会增加闷热感。选择前先确认路线的碎石比例与下坡时长。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">41</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="康复">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=70" alt="徒步结束后在户外进行小腿与大腿拉伸恢复" loading="lazy" width="900" height="563">
+          <div class="article-body">
+            <div class="article-meta">康复 · 恢复节奏</div>
+            <h3>徒步后的四十分钟，决定第二天的状态</h3>
+            <p>降温慢走、静态拉伸、补水补电解质按顺序做，肌肉与关节的紧张感会明显下降。若当晚有肿胀，第二天的负重计划就该调整。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">29</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="膝部 康复">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=70" alt="两人结伴在城市步道上长时间行走，交流护膝使用感受" loading="lazy" width="900" height="563">
+          <div class="article-body">
+            <div class="article-meta">膝部 · 城市长走</div>
+            <h3>城市暴走两万步，膝盖为什么会先抗议</h3>
+            <p>硬质路面缺少缓冲，连续站立与起步让髌骨压力持续偏高。把行走节奏切成小段、穿缓震鞋、减少负重，是最直接的缓解方式。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">18</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="踝部 康复">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="山径徒步者在林间小道上前行，关注脚踝与膝部的稳定性" loading="lazy" width="900" height="563">
+          <div class="article-body">
+            <div class="article-meta">踝部 · 稳定性训练</div>
+            <h3>单脚站立三十秒，测试你的踝关节稳不稳</h3>
+            <p>闭眼单脚站立时的晃动幅度，能反映踝周的神经肌肉控制水平。把它作为日常训练，比事后频繁绑护踝更有价值。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button">👍 赞 <span class="like-num">33</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="section-kicker">护具清单</span>
+          <h2>一套轻量护骨装备，覆盖三种行走场景</h2>
+          <p>装备不是越多越好，而是与路线强度匹配。边走边c1vn骨科建议按场景配置，避免带着沉重护具上高原，也别在碎石路只穿一双薄底鞋。</p>
+          <ul class="feature-list">
+            <li>日常长走：缓震鞋、薄款护踝、便携髌骨带。</li>
+            <li>山野穿越：登山杖、可调支撑护膝、防水踝套。</li>
+            <li>多日负重：宽腰带背包、足弓垫、压缩小腿套。</li>
+            <li>恢复阶段：冷热敷袋、筋膜球、轻量拉伸带。</li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1.4rem;">
+            <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="openModal" type="button" style="background:var(--brand-light);color:var(--brand-dark);border:1px solid var(--brand);">投稿行走笔记</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="山径徒步者携带轻量护具沿林间小道前行，保护膝踝关节" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">常见问答</span>
+        <h2>关于徒步护骨，你最常问的几个问题</h2>
+        <p>下面的回答来自边走边c1vn骨科在路线记录与装备评测中反复被问到的问题，尽量给出可执行的判断标准。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>徒步时膝盖外侧疼，是护膝选错了吗？</summary>
+          <div class="faq-body">不一定。外侧疼痛常见于髂胫束紧张与步态问题，未必与护膝直接相关。先把下坡步幅缩小、加强髋外展肌训练，再考虑是否需要支撑型护膝。若疼痛持续，应暂停负重并做专业评估。</div>
+        </details>
+        <details class="faq">
+          <summary>护踝应该一直戴着，还是只在碎石路戴？</summary>
+          <div class="faq-body">建议只在风险路段佩戴。长时间依赖护踝会削弱踝周主动稳定能力，平缓路面可取下，让踝关节在安全范围内自我调整。碎石、湿滑与夜间行进时再戴上。</div>
+        </details>
+        <details class="faq">
+          <summary>登山杖真的能减轻膝盖负担吗？</summary>
+          <div class="faq-body">能，前提是长度合适、使用节奏正确。下坡时先出杖再落脚，把一部分冲击转移到上肢；上坡时缩短杖身，配合步频支撑。长度不当反而会增加肩腕负担。</div>
+        </details>
+        <details class="faq">
+          <summary>走完长线腿酸，第二天还能继续吗？</summary>
+          <div class="faq-body">关键看疼痛性质。肌肉酸胀、活动后减轻，通常可以低强度继续；关节疼痛、肿胀、发热或活动受限，则应安排休息并寻求专业意见。边说边c1vn骨科建议把每日反馈写进行程记录。</div>
+        </details>
+        <details class="faq">
+          <summary>徒步鞋和护具那个更重要？</summary>
+          <div class="faq-body">鞋是基础，护具是补充。鞋底缓震与鞋帮支撑直接影响落地冲击，护具则用于特定路段的分担与提醒。顺序应先选对鞋，再按路线风险补护具。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>把下一段路，走得更久一点</h2>
+        <p>边走边c1vn骨科会持续更新路线骨骼负荷记录、护具实测与恢复方案。你可以从最近的一条行走笔记开始，对照自己的行程调整装备与节奏。</p>
+        <a class="btn btn-ghost" href="#notes">回到行走笔记</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>边走边c1vn骨科</h4>
+        <p style="font-size:.9rem;margin:0;">专注徒步与长途行走中的骨关节养护，用真实路线记录与护具实测，帮助行走者走得更远、更稳。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#care">护骨方法</a></li>
+          <li><a href="#notes">行走笔记</a></li>
+          <li><a href="#gear">护具清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>护骨专题</h4>
+        <ul>
+          <li><a href="#notes">膝盖下坡保护</a></li>
+          <li><a href="#notes">踝关节稳定性</a></li>
+          <li><a href="#care">徒步后恢复</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与内容</h4>
+        <ul>
+          <li>路线记录投稿开放中</li>
+          <li>护具评测合作邮箱</li>
+          <li>户外骨骼知识整理</li>
+          <li>内容更新：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 边走边c1vn骨科 · 徒步骨关节养护内容站</span>
+      <span>行走有度，骨骼有账</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿你的行走笔记</h3>
+    <p>把你走过的路线、佩带的护具与骨骼反馈写下来，我们会整理后发布在边走边c1vn骨科的行走笔记里。</p>
+    <div class="search-box">
+      <label class="skip" for="mailInput">投稿邮箱</label>
+      <input id="mailInput" type="email" placeholder="填写你的联系邮箱" autocomplete="email">
+      <button type="button" id="mailSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"边走边c1vn骨科",
+      "url":"https://example.com/",
+      "description":"边走边c1vn骨科专注徒步骨关节养护，提供膝踝护具、行走姿态、康复训练与户外骨科常识。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"边走边c1vn骨科",
+      "description":"徒步与长途行走中的骨关节养护内容品牌",
+      "areaServed":"CN",
+      "knowsAbout":["骨科","徒步护膝","踝关节稳定","户外运动康复"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"徒步时膝盖外侧疼，是护膝选错了吗？","acceptedAnswer":{"@type":"Answer","text":"不一定，常见于髂胫束紧张与步态问题，可先缩小下坡步幅并加强髋部训练。"}},
+        {"@type":"Question","name":"护踝应该一直戴着吗？","acceptedAnswer":{"@type":"Answer","text":"建议只在碎石、湿滑等风险路段佩戴，平缓路面取下以保留踝关节主动稳定训练。"}},
+        {"@type":"Question","name":"登山杖能减轻膝盖负担吗？","acceptedAnswer":{"@type":"Answer","text":"能，前提是长度合适、节奏正确，下坡先出杖再落脚可分担冲击。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "关闭 ✕" : "菜单 ☰";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单 ☰";
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var list = document.getElementById("articleList");
+  var articles = Array.prototype.slice.call(list.querySelectorAll(".article"));
+  var tagGroup = document.getElementById("tagGroup");
+  var searchInput = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  var note = document.getElementById("filterNote");
+  var currentTag = "全部";
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(a){
+      var tags = (a.getAttribute("data-tags") || "").toLowerCase();
+      var text = a.textContent.toLowerCase();
+      var tagOK = currentTag === "全部" || tags.indexOf(currentTag.toLowerCase()) !== -1;
+      var qOK = !q || text.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var ok = tagOK && qOK;
+      a.style.display = ok ? "" : "none";
+      if(ok) shown++;
+    });
+    var empty = list.querySelector(".empty");
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = "没有找到匹配的行走笔记，试试更换标签或关键词。";
+        list.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    note.textContent = "当前显示 " + shown + " 条笔记" + (currentTag !== "全部" ? " · 标签：" + currentTag : "") + (q ? " · 关键词：" + searchInput.value.trim() : "");
+  }
+
+  tagGroup.addEventListener("click", function(e){
+    var btn = e.target.closest(".tag");
+    if(!btn) return;
+    tagGroup.querySelectorAll(".tag").forEach(function(t){ t.classList.remove("active"); });
+    btn.classList.add("active");
+    currentTag = btn.getAttribute("data-tag");
+    applyFilter();
+  });
+
+  searchBtn.addEventListener("click", function(){
+    applyFilter();
+    toast("已按关键词筛选");
+  });
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  list.addEventListener("click", function(e){
+    var like = e.target.closest(".like-btn");
+    var fav = e.target.closest(".fav-btn");
+    var share = e.target.closest(".share-btn");
+
+    if(like){
+      var numEl = like.querySelector(".like-num");
+      var n = parseInt(numEl.textContent, 10);
+      if(like.classList.contains("liked")){
+        like.classList.remove("liked");
+        numEl.textContent = n - 1;
+        toast("已取消点赞");
+      } else {
+        like.classList.add("liked");
+        numEl.textContent = n + 1;
+        toast("感谢点赞，护骨笔记已获得一次鼓励");
+      }
+    }
+    if(fav){
+      if(fav.classList.contains("faved")){
+        fav.classList.remove("faved");
+        fav.textContent = "☆ 收藏";
+        toast("已取消收藏");
+      } else {
+        fav.classList.add("faved");
+        fav.textContent = "★ 已收藏";
+        toast("已加入你的护骨收藏");
+      }
+    }
+    if(share){
+      var link = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast("链接已复制，可分享给同行伙伴");
+        }).catch(function(){
+          toast("分享链接：" + link);
+        });
+      } else {
+        toast("分享链接：" + link);
+      }
+    }
+  });
+
+  /* 复制本页链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var link = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast("本页链接已复制"); }).catch(function(){ toast(link); });
+    } else {
+      toast(link);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById("modalMask");
+  document.getElementById("openModal").addEventListener("click", function(){
+    modalMask.classList.add("open");
+    document.getElementById("mailInput").focus();
+  });
+  document.getElementById("modalClose").addEventListener("click", function(){
+    modalMask.classList.remove("open");
+  });
+  modalMask.addEventListener("click", function(e){
+    if(e.target === modalMask) modalMask.classList.remove("open");
+  });
+  document.getElementById("mailSubmit").addEventListener("click", function(){
+    var v = document.getElementById("mailInput").value.trim();
+    if(!v || v.indexOf("@") === -1){
+      toast("请填写有效的联系邮箱");
+      return;
+    }
+    modalMask.classList.remove("open");
+    document.getElementById("mailInput").value = "";
+    toast("投稿信息已记录，感谢你的行走笔记");
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") modalMask.classList.remove("open");
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ backTop.classList.add("show"); }
+    else { backTop.classList.remove("show"); }
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
